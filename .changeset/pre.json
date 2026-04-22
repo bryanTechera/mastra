@@ -130,6 +130,8 @@
     "@mastra/vercel": "0.1.0"
   },
   "changesets": [
-    "green-birds-knock"
+    "automated-provider-registry-20260422-065134",
+    "green-birds-knock",
+    "small-otters-take"
   ]
 }

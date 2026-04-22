@@ -1,5 +1,15 @@
 # mastra
 
+## 1.6.2-alpha.0
+
+### Patch Changes
+
+- Hide internal log during `mastra dev` startup (that was previously already hidden but got exposed again by a recent change) ([#15616](https://github.com/mastra-ai/mastra/pull/15616))
+
+- Updated dependencies [[`f112db1`](https://github.com/mastra-ai/mastra/commit/f112db179557ae9b5a0f1d25dc47f928d7d61cd9)]:
+  - @mastra/core@1.26.1-alpha.0
+  - @mastra/deployer@1.26.1-alpha.0
+
 ## 1.6.1
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @mastra/koa
 
+## 1.4.11-alpha.0
+
+### Patch Changes
+
+- Updated dependencies [[`f112db1`](https://github.com/mastra-ai/mastra/commit/f112db179557ae9b5a0f1d25dc47f928d7d61cd9)]:
+  - @mastra/core@1.26.1-alpha.0
+  - @mastra/server@1.26.1-alpha.0
+
 ## 1.4.10
 
 ### Patch Changes
